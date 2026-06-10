@@ -1,0 +1,11 @@
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/query/projector/ProductEventProjector.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/entity/ProductWriteEntity.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/query/entity/ProductReadEntity.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/dto/CreateProductCommand.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/service/ProductCommandService.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/repository/ProductCommandRepository.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/query/controller/ProductQueryController.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/events/ProductCreatedEvent.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/CqrsApplication.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/command/controller/ProductCommandController.java
+/Users/avinashrana/.gemini/antigravity/scratch/cqrs-pattern-demo/src/main/java/com/example/cqrs/query/repository/ProductQueryRepository.java

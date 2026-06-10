@@ -1,0 +1,11 @@
+com/example/cqrs/command/repository/ProductCommandRepository.class
+com/example/cqrs/command/events/ProductCreatedEvent.class
+com/example/cqrs/command/dto/CreateProductCommand.class
+com/example/cqrs/query/repository/ProductQueryRepository.class
+com/example/cqrs/command/entity/ProductWriteEntity.class
+com/example/cqrs/command/controller/ProductCommandController.class
+com/example/cqrs/query/projector/ProductEventProjector.class
+com/example/cqrs/command/service/ProductCommandService.class
+com/example/cqrs/CqrsApplication.class
+com/example/cqrs/query/entity/ProductReadEntity.class
+com/example/cqrs/query/controller/ProductQueryController.class
