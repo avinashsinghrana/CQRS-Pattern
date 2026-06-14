@@ -1,0 +1,10 @@
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/command/service/ProductCommandService.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/command/dto/CreateProductCommand.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/command/repository/ProductCommandRepository.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/config/ReadDatabaseConfig.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/CqrsApplication.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/command/controller/ProductCommandController.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/query/controller/ProductQueryController.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/domain/entity/Product.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/config/WriteDatabaseConfig.java
+/Users/avinashrana/Desktop/Microservice Design/CQRS/cqrs-pattern-using-db-replication/src/main/java/com/example/cqrs/query/repository/ProductQueryRepository.java
